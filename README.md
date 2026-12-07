@@ -7,6 +7,7 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/svetlyobg/vim)
 ![GitHub issues](https://img.shields.io/github/issues/svetlyobg/vim)
 ![Twitter Follow](https://img.shields.io/twitter/follow/svkosev?style=social)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144/)
 
 [Български](#български) · [English](#english)
 
